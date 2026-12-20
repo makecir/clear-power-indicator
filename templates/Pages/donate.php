@@ -70,6 +70,7 @@
                 <li>qs 様</li>
                 <li>背中 様</li>
                 <li>amylase 様</li>
+                <li>SU-CHO 様</li>
             </ul>
         </div>
     </div>
